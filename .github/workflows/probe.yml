@@ -1,7 +1,15 @@
 name: probe
 on: [workflow_dispatch]
 jobs:
-  t:
-    runs-on: macos-14
-    steps:
-      - run: echo hello && xcodebuild -version
+  u:
+    runs-on: ubuntu-latest
+    steps: [{run: "echo ubuntu-ok"}]
+  m13:
+    runs-on: macos-13
+    steps: [{run: "echo m13-ok && sw_vers"}]
+  mlatest:
+    runs-on: macos-latest
+    steps: [{run: "echo mlatest-ok && sw_vers"}]
+  m15:
+    runs-on: macos-15
+    steps: [{run: "echo m15-ok && sw_vers"}]
